@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete HTML5 elements demonstration">
+    <meta name="author" content="Student">
+    <title>Complete HTML5 Demonstration</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Complete HTML5 Demonstration</h1>
+    <p>Learning all important HTML elements in one file</p>
+
+    <nav>
+        <a href="#text">Text</a>
+        <a href="#links">Links</a>
+        <a href="#lists">Lists</a>
+        <a href="#tables">Tables</a>
+        <a href="#forms">Forms</a>
+        <a href="#media">Media</a>
+        <a href="#semantic">Semantic</a>
+        <a href="#interactive">Interactive</a>
+    </nav>
+</header>
+
+<main>
+<section id="text">
+    <h2>1. Headings and Paragraphs</h2>
+
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <p>This is a paragraph in HTML.</p>
+
+    <p>
+        This is a <b>bold</b> text.
+        This is an <i>italic</i> text.
+        This is an <u>underlined</u> text.
+    </p>
+
+    <p>
+        <strong>This is important text.</strong>
+        <em>This is emphasized text.</em>
+        <mark>This is highlighted text.</mark>
+    </p>
+
+    <p>
+        <del>Deleted text</del>
+        <ins>Inserted text</ins>
+    </p>
+
+    <p>
+        H<sub>2</sub>O
+        <br>
+        X<sup>2</sup>
+    </p>
+
+    <p>
+        <small>This is small text.</small>
+    </p>
+
+    <hr>
+
+    <pre>
+This is preformatted text.
+    Spaces and line breaks
+        are preserved.
+    </pre>
+
+    <p>
+        HTML stands for
+        <abbr title="HyperText Markup Language">HTML</abbr>.
+    </p>
+
+    <p>
+        <q>This is a short quotation.</q>
+    </p>
+
+    <blockquote>
+        This is a block quotation example.
+    </blockquote>
+
+    <address>
+        Contact: student@example.com
+    </address>
+</section>
+<section id="links">
+    <h2>2. Links</h2>
+
+    <p>
+        <a href="https://www.google.com">Visit Google</a>
+    </p>
+
+    <p>
+        <a href="https://www.google.com" target="_blank" rel="noopener">
+            Open Google in a new tab
+        </a>
+    </p>
+
+    <p>
+        <a href="#forms">Jump to Forms</a>
+    </p>
+
+    <p>
+        <a href="mailto:student@example.com">Send Email</a>
+    </p>
+
+    <p>
+        <a href="tel:+911234567890">Call</a>
+    </p>
+</section>
+<section id="images">
+    <h2>3. Images</h2>
+
+    <h3>Image using URL</h3>
+
+    <img
+        src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+        alt="Beautiful landscape with mountains and lake"
+        width="400">
+
+    <h3>Image with Figure</h3>
+
+    <figure>
+        <img
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80"
+            alt="Mountain landscape"
+            width="400">
+
+        <figcaption>
+            Beautiful mountain landscape
+        </figcaption>
+    </figure>
+
+    <h3>Another Image</h3>
+
+    <img
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+        alt="Nature scenery"
+        width="400">
+</section>
+<section id="lists">
+    <h2>4. Lists</h2>
+
+    <h3>Unordered List</h3>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+
+    <ol>
+        <li>Open VS Code</li>
+        <li>Write HTML</li>
+        <li>Run the page</li>
+    </ol>
+
+    <h3>Ordered List with Type</h3>
+
+    <ol type="A">
+        <li>First</li>
+        <li>Second</li>
+        <li>Third</li>
+    </ol>
+
+    <h3>Nested List</h3>
+
+    <ul>
+        <li>Programming
+            <ul>
+                <li>C</li>
+                <li>Python</li>
+            </ul>
+        </li>
+        <li>Web Development</li>
+    </ul>
+
+    <h3>Description List</h3>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Structure of a web page</dd>
+
+        <dt>CSS</dt>
+        <dd>Styling of a web page</dd>
+
+        <dt>JavaScript</dt>
+        <dd>Behavior of a web page</dd>
+    </dl>
+
+    <h3>Menu</h3>
+
+    <menu>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+    </menu>
+</section>
+
+<!-- 5. TABLES -->
+<section id="tables">
+    <h2>5. Tables</h2>
+
+    <h3>Basic Table</h3>
+
+    <table border="1">
+        <caption>Student Details</caption>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ganesh</td>
+                <td>CSE</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Rahul</td>
+                <td>IT</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Arjun</td>
+                <td>AI</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">Student Information Table</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <h3>Table with Colspan</h3>
+
+    <table border="1">
+        <tr>
+            <th colspan="2">Student Information</th>
+        </tr>
+
+        <tr>
+            <td>Name</td>
+            <td>Ganesh</td>
+        </tr>
+    </table>
+
+    <h3>Table with Rowspan</h3>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Ganesh</td>
+            <td>HTML</td>
+        </tr>
+
+        <tr>
+            <td>CSS</td>
+        </tr>
+    </table>
+</section>
+<section id="forms">
+    <h2>6. HTML Forms</h2>
+
+    <form action="#" method="get">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age">
+        <br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br>
+
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time">
+        <br>
+
+        <label for="color">Color:</label>
+        <input type="color" id="color" name="color">
+        <br>
+
+        <label for="range">Range:</label>
+        <input type="range" id="range" name="range">
+        <br>
+
+        <label for="file">Upload File:</label>
+        <input type="file" id="file" name="file">
+        <br>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone">
+        <br>
+
+        <label for="website">Website:</label>
+        <input type="url" id="website" name="website">
+        <br>
+
+        <label for="search">Search:</label>
+        <input type="search" id="search" name="search">
+        <br>
+
+        <label for="month">Month:</label>
+        <input type="month" id="month" name="month">
+        <br>
+
+        <label for="week">Week:</label>
+        <input type="week" id="week" name="week">
+        <br>
+
+        <h3>Radio Buttons</h3>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+
+        <h3>Checkboxes</h3>
+
+        <input type="checkbox" id="html" name="skills" value="HTML">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="skills" value="CSS">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" id="python" name="skills" value="Python">
+        <label for="python">Python</label>
+
+        <h3>Dropdown</h3>
+
+        <label for="course">Select Course:</label>
+
+        <select id="course" name="course">
+            <option value="">Select</option>
+            <option value="cse">CSE</option>
+            <option value="it">IT</option>
+            <option value="ai">AI</option>
+        </select>
+
+        <h3>Textarea</h3>
+
+        <label for="message">Message:</label>
+
+        <textarea id="message" name="message" rows="4" cols="30"></textarea>
+
+        <h3>Fieldset and Legend</h3>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city">
+
+            <br>
+
+            <label for="country">Country:</label>
+            <input type="text" id="country" name="country">
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button">Normal Button</button>
+
+    </form>
+</section>
+<section id="validation">
+    <h2>7. Form Validation</h2>
+
+    <form>
+        <label for="required-name">Name:</label>
+        <input type="text" id="required-name" required>
+        <br>
+
+        <label for="required-email">Email:</label>
+        <input type="email" id="required-email" required>
+        <br>
+
+        <label for="required-password">Password:</label>
+        <input
+            type="password"
+            id="required-password"
+            minlength="8"
+            required>
+        <br>
+
+        <label for="required-age">Age:</label>
+        <input type="number" id="required-age" min="18" max="100">
+        <br>
+
+        <button type="submit">Validate</button>
+    </form>
+</section>
+<section id="semantic">
+    <h2>8. Semantic HTML Elements</h2>
+
+    <article>
+        <header>
+            <h3>Article Title</h3>
+        </header>
+
+        <p>
+            This is an article using semantic HTML elements.
+        </p>
+
+        <footer>
+            <p>Article footer</p>
+        </footer>
+    </article>
+
+    <aside>
+        <h3>Aside Content</h3>
+        <p>This is additional information.</p>
+    </aside>
+
+    <section>
+        <h3>Section Element</h3>
+        <p>This content belongs to a section.</p>
+    </section>
+</section>
+<section id="divspan">
+    <h2>9. Div and Span</h2>
+
+    <div>
+        <h3>Block Container</h3>
+        <p>This is inside a div element.</p>
+    </div>
+
+    <p>
+        This is an example of
+        <span style="color: blue;">inline styling using span</span>.
+    </p>
+</section>
+<section id="iframe">
+    <h2>10. Iframe</h2>
+
+    <iframe
+        src="https://www.example.com"
+        width="500"
+        height="300"
+        title="Example website">
+    </iframe>
+</section>
+<section id="media">
+    <h2>11. Video</h2>
+
+    <h3>Sample Video</h3>
+
+    <video width="500" controls preload="metadata">
+        <source
+            src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+            type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <h3>Video with Autoplay, Muted and Loop</h3>
+
+    <video width="500" autoplay muted loop controls>
+        <source
+            src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+            type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <h3>Audio</h3>
+
+    <audio controls>
+        <source
+            src="https://www.w3schools.com/html/horse.mp3"
+            type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+</section>
+<section id="interactive">
+    <h2>12. Interactive HTML Elements</h2>
+
+    <h3>Details and Summary</h3>
+
+    <details>
+        <summary>Click to view details</summary>
+        <p>This content becomes visible when clicked.</p>
+    </details>
+
+    <h3>Progress</h3>
+
+    <label for="progress">Progress:</label>
+    <progress id="progress" value="70" max="100"></progress>
+
+    <h3>Meter</h3>
+
+    <label for="meter">Score:</label>
+    <meter id="meter" value="7" min="0" max="10"></meter>
+
+    <h3>Output</h3>
+
+    <output>Result: 100</output>
+
+    <h3>Time</h3>
+
+    <p>
+        Today is
+        <time datetime="2026-11-27">27 November 2026</time>
+    </p>
+</section>
+<section id="graphics">
+    <h2>13. SVG Graphics</h2>
+
+    <svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+
+        <rect
+            x="20"
+            y="20"
+            width="100"
+            height="60"
+            fill="blue">
+        </rect>
+
+        <circle
+            cx="180"
+            cy="50"
+            r="30"
+            fill="red">
+        </circle>
+
+        <line
+            x1="20"
+            y1="120"
+            x2="250"
+            y2="120"
+            stroke="black"
+            stroke-width="3">
+        </line>
+
+        <text
+            x="20"
+            y="160"
+            fill="green">
+            SVG Example
+        </text>
+
+    </svg>
+</section>
+<section id="canvas">
+    <h2>14. Canvas</h2>
+
+    <canvas id="myCanvas" width="300" height="150">
+        Canvas not supported.
+    </canvas>
+</section>
+<section id="student-form">
+    <h2>15. Student Registration Form</h2>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Student Registration</legend>
+
+            <label for="student-name">Full Name:</label>
+            <input type="text" id="student-name" name="student-name" required>
+            <br>
+
+            <label for="student-email">Email:</label>
+            <input type="email" id="student-email" name="student-email" required>
+            <br>
+
+            <label for="student-phone">Phone:</label>
+            <input type="tel" id="student-phone" name="student-phone">
+            <br>
+
+            <label for="student-dob">Date of Birth:</label>
+            <input type="date" id="student-dob" name="student-dob">
+            <br>
+
+            <label for="student-course">Course:</label>
+
+            <select id="student-course" name="student-course">
+                <option value="">Select Course</option>
+                <option value="btech">B.Tech</option>
+                <option value="bca">BCA</option>
+                <option value="bsc">B.Sc</option>
+            </select>
+
+            <br>
+
+            <label>Gender:</label>
+
+            <input
+                type="radio"
+                id="student-male"
+                name="student-gender"
+                value="male">
+
+            <label for="student-male">Male</label>
+
+            <input
+                type="radio"
+                id="student-female"
+                name="student-gender"
+                value="female">
+
+            <label for="student-female">Female</label>
+
+            <br>
+
+            <label for="student-address">Address:</label>
+
+            <textarea
+                id="student-address"
+                name="student-address"
+                rows="4">
+            </textarea>
+
+            <br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+
+        </fieldset>
+
+    </form>
+</section>
+</main>
+<footer>
+    <p>&copy; 2026 HTML5 Demonstration</p>
+    <p>Created for HTML learning</p>
+</footer>
+<script>
+    const canvas = document.getElementById("myCanvas");
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "blue";
+    ctx.fillRect(20, 20, 100, 60);
+    ctx.beginPath();
+    ctx.arc(200, 60, 30, 0, 2 * Math.PI);
+    ctx.fillStyle = "red";
+    ctx.fill();
+    ctx.font = "20px Arial";
+    ctx.fillStyle = "green";
+    ctx.fillText("Canvas Example", 20, 120);
+</script></body>
+</html>
